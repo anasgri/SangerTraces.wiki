@@ -65,8 +65,18 @@ fig.save("Test2.png")
 <img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/ColorBlind.png" alt = "ColorBlind">
 <p>Geneious-like</p>
 <img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/Geneious-like.png" alt = "Geneious-like">
-<p>Geneious-like</p>
+<p>HelixPropensity</p>
 <img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/HelixPropensity.png" alt = "HelixPropensity">
+<p>Nazgul</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/Nazgul.png" alt = "Nazgul">
+<p>Hydrophobicity</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/Hydrophobicity.png" alt = "Hydrophobicity">
+<p>Simple</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/Simple.png" alt = "Simple">
+<p>StrandPropensity</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/StrandPropensity.png" alt = "StrandPropensity">
+<p>TurnPropensity</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/TurnPropensity.png" alt = "TurnPropensity">
 </li>
 
 <li>show_calls (bool, optional) — Whether to display base call letters below traces. Default is True, change to False to disable </li>

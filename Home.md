@@ -9,6 +9,7 @@ pip install SangerTraces
 ```
 
 <h3>Usage</h3>
+<h4>Simple usage case</h4>
 
 ```python
 # import the package
@@ -23,3 +24,13 @@ fig2 = trace.plot_ab1_trace()
 fig2.save("Test1.png")
 ```
 <h3>Parameters of the SangerTrace class</h3>
+<ul><li>filename (str, required) — Path to the AB1 file to visualize.</li>
+<li>start (int, optional) — Start position for visualization (nucleotide number). Must be the positive integer. If invalid value is provided defaults to 1</li>
+<li>end (int, optional) — End position for visualization. Must be the positive integer. Defaults to full sequence length if invalid value is provided</li>
+<li>wrap_length (int, optional) — Number of bases to display per row. Defaults displaying the entire sequence on one row if not provided or invalid value is provided</li>
+<li>color_scheme (str, optional) — Color scheme for nucleotide traces and translated protein. Available options: 'Nazgul', 'Simple', 'ColorBlind', 'Geneious-like', 'Hydrophobicity', 'HelixPropensity', 'StrandPropensity', 'TurnPropensity', 'BuriedIndex'. Default value is ColorBlind</li>
+<li>translate (list or str, optional) — Translation frames for the sequence. If not provided no translation is shown. 
+ Accepts a list from 'FR1', 'FR2', 'FR3', 'FR1_rev', 'FR2_rev', 'FR3_rev'. Alternatively accepts the string 'forward' (shows all forward frames) or 'reverse' (shows all reverse frames).</li>
+<li>show_calls (bool, optional) — Whether to display base call letters below traces. Default is True, change to False to disable </li>
+<li>show_quality (bool, optional) — Whether to display Phred quality scores as bars. Default is True, change to False to disable </li>
+</ul>

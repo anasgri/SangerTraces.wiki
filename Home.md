@@ -14,3 +14,4 @@ fig2 = trace.plot_ab1_trace()
 # save the figure
 fig2.save("Test1.png")
 ```
+<h3>Parameters of the SangerTrace class</h3>

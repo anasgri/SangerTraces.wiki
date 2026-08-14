@@ -59,7 +59,7 @@ fig.save("Test2.png")
 
 <li>color_scheme (str, optional) — Color scheme for nucleotide traces and translated protein. Available options: 'Nazgul', 'Simple', 'ColorBlind', 'Geneious-like', 'Hydrophobicity', 'HelixPropensity', 'StrandPropensity', 'TurnPropensity', 'BuriedIndex'. Default value is ColorBlind.
 <p>The images below show how each color scheme looks like</p>
-
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/BuriedIndex.png" alt = "BuriedIndex">
 </li>
 
 <li>show_calls (bool, optional) — Whether to display base call letters below traces. Default is True, change to False to disable </li>

@@ -61,9 +61,12 @@ fig.save("Test2.png")
 <p>The images below show how each color scheme looks like</p>
 <p>BuriedIndex</p>
 <img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/BuriedIndex.png" alt = "BuriedIndex">
-<p>BuriedIndex</p>
+<p>ColorBlind</p>
 <img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/ColorBlind.png" alt = "ColorBlind">
-
+<p>Geneious-like</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/Geneious-like.png" alt = "Geneious-like">
+<p>Geneious-like</p>
+<img src = "https://github.com/anasgri/SangerTraces/blob/main/wiki_pictures/HelixPropensity.png" alt = "HelixPropensity">
 </li>
 
 <li>show_calls (bool, optional) — Whether to display base call letters below traces. Default is True, change to False to disable </li>

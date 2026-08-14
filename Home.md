@@ -57,9 +57,11 @@ fig.save("Test2.png")
 </li>
 
 
-<li>color_scheme (str, optional) — Color scheme for nucleotide traces and translated protein. Available options: 'Nazgul', 'Simple', 'ColorBlind', 'Geneious-like', 'Hydrophobicity', 'HelixPropensity', 'StrandPropensity', 'TurnPropensity', 'BuriedIndex'. Default value is ColorBlind</li>
-<li>translate (list or str, optional) — Translation frames for the sequence. If not provided no translation is shown. 
- Accepts a list from 'FR1', 'FR2', 'FR3', 'FR1_rev', 'FR2_rev', 'FR3_rev'. Alternatively accepts the string 'forward' (shows all forward frames) or 'reverse' (shows all reverse frames).</li>
+<li>color_scheme (str, optional) — Color scheme for nucleotide traces and translated protein. Available options: 'Nazgul', 'Simple', 'ColorBlind', 'Geneious-like', 'Hydrophobicity', 'HelixPropensity', 'StrandPropensity', 'TurnPropensity', 'BuriedIndex'. Default value is ColorBlind.
+<p>The images below show how each color scheme looks like</p>
+
+</li>
+
 <li>show_calls (bool, optional) — Whether to display base call letters below traces. Default is True, change to False to disable </li>
 <li>show_quality (bool, optional) — Whether to display Phred quality scores as bars. Default is True, change to False to disable </li>
 </ul>

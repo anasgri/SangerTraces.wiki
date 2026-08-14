@@ -3,10 +3,13 @@
 <p>SangerTraces is the package that allows to visualize the contents of the <code>ab1</code> files. It comes with 9 pre-made color schemes. The Hydrophobicity, HelixPropensity, StrandPropensity, TurnPropensity and BurriedIndex color schemes were reused from https://github.com/moshi4/pyMSAviz. <a href = "https://github.com/moshi4/pyMSAviz">pyMSAviz</a> package.</p>
 
 <h3>Installation</h3>
+
 ```bash
 pip install SangerTraces
 ```
+
 <h3>Usage</h3>
+
 ```python
 # import the package
 from sangertraces import SangerTrace

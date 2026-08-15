@@ -127,4 +127,5 @@ fig.save("Test2.png")
 <li><strong>show_calls</strong> (bool, optional) — Whether to display base-call letters below the traces. The default is <code>True</code>. Set to <code>False</code> to disable.</li>
 
 <li><strong>show_quality</strong> (bool, optional) — Whether to display Phred quality scores as bars. The default is <code>True</code>. Set to <code>False</code> to disable.</li>
+<li><strong>plot_title</strong> (str, optional) — plot title.</li>
 </ul>

@@ -129,3 +129,8 @@ fig.save("Test2.png")
 <li><strong>show_quality</strong> (bool, optional) — Whether to display Phred quality scores as bars. The default is <code>True</code>. Set to <code>False</code> to disable.</li>
 <li><strong>plot_title</strong> (str, optional) — plot title.</li>
 </ul>
+
+<h3>Contributing or contacting author</h3>
+<p><a href="mailto:gricenkoanastasija@yahoo.com">gricenkoanastasija@yahoo.com</a></p>
+<br/>
+<p>If you find the package useful go to https://github.com/anasgri/SangerTraces and 🌟 star it</p>
